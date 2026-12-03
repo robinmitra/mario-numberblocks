@@ -1,7 +1,7 @@
 {
-  "name": "number-hop",
+  "name": "mario-numberblocks",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "scripts": {
     "dev": "vite --host",
@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@fontsource/fredoka": "^5.3.0",
     "phaser": "^4.2.1"
   },
   "devDependencies": {

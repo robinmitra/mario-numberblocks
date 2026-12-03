@@ -1,13 +1,13 @@
 {
-  "name": "Number Hop",
-  "short_name": "Number Hop",
-  "description": "A co-op number platformer for little ones.",
+  "name": "Mario Numberblocks",
+  "short_name": "Mario Numbers",
+  "description": "A number-learning platformer for little ones.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
   "orientation": "landscape",
-  "background_color": "#74c0fc",
-  "theme_color": "#74c0fc",
+  "background_color": "#5b9bf0",
+  "theme_color": "#5b9bf0",
   "icons": [
     { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" },
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
